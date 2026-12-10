@@ -1,0 +1,67 @@
+﻿Intro_Order;Project_ID;Segment_ID;Country;Project_Name;Start_Year;End_Year;Start_Status;End_Status;Description;ID
+1;P01;P01_01;Ottoman;Raqqa;1905;1906;initial;paused;Excavation Team: Theodor Makridi (Ottoman Imperial Museum);48
+1;P01;P01_02;Ottoman;Raqqa;1908;1908;resumed;completed;Excavation Team: Haydar (Ottoman Imperial Museum);49
+2;P02;P02_01;Ottoman;Thasos;1909;1909;initial;completed;Excavation Team: Theodor Makridi (Ottoman Imperial Museum);50
+3;P03;P03_01;Ottoman;Dadya;1910;1910;initial;completed;Excavation Team: Tuhfezade Mehmed Ali;47
+5;P04;P04_01;Ottoman;Troas Region;1894;1915;initial;paused;Excavation Team: Eyüp Sabri (Ottoman Imperial Museum);51
+4;P05;P05_01;Ottoman;Joshua's Hill;1925;1927;initial;paused;Excavation Team: İlyas Beyzade Yusuf Bahri;52
+4;P05;P05_02;Ottoman;Joshua's Hill;1928;1928;resumed;completed;"Excavation Team: İlyas Beyzade Yusuf Bahri; Haydar (Ottoman Imperial Museum)";53
+6;P06;P06_01;Britain;Nimrud;1853;1855;initial;completed;"Excavation Team: Hormuzd Rassam & William Kennett Loftus (British Museum; Assyrian Excavation Fund)";27
+5;P04;P04_02;Britain;Troas Region;1915;1923;resumed;completed;Excavation Team: The British Army;31
+7;P07;P07_01;Britain;Ninova;1878;1882;initial;paused;Excavation Team: Hormuzd Rassam (British Museum);32
+7;P07;P07_02;Britain;Ninova;1888;1891;resumed;paused;Excavation Team: E. A. Wallis Budge (British Museum);33
+7;P07;P07_03;Britain;Ninova;1903;1904;resumed;paused;"Excavation Team: Leonard Willam King (British Museum); Kamil; Rıza (Ottoman Imperial Museum)";34
+7;P07;P07_04;Britain;Ninova;1904;1905;resumed;completed;"Excavation Team: R. Campbell Thompson (British Museum); Kamil; Rıza (Ottoman Imperial Museum)";35
+8;P08;P08_01;Britain;Tel-el Has;1891;1893;initial;completed;Excavation Team: Frederick Jones Bliss (The Palestine Exploration Fund);29
+9;P09;P09_01;Britain;Jerusalem;1894;1897;initial;completed;"Excavation Team: Frederick Jones Bliss & Archibald Campbell Dickie (The Palestine Exploration Fund); İbrahim Edhem; Şevket (Ottoman Imperial Museum)";28
+10;P10;P10_01;Britain;Cyzicus;1902;1906;initial;completed;"Excavation Team: Robert de Rustafjaell & Frederick William Hasluck (British School at Athens); Bedri (Ottoman Imperial Museum)";30
+11;P11;P11_01;Britain;Coba Höyük;1908;1911;initial;completed;Excavation Team: John Garstang (Liverpool University);37
+12;P12;P12_01;Britain;Beth Shemesh;1911;1912;initial;completed;Excavation Team: Duncan Mackenzie (The Palestine Exploration Fund);36
+13;P13;P13_01;Britain;Babil;1878;1882;initial;paused;Excavation Team: Hormuzd Rassam (British Museum);26
+27;P14;P14_01;Netherlands;Tell Balata;1926;1934;resumed;completed;Excavation Team: Ernest Sellin & Franz Böhl & Gabriel Welter & Aage Schmidt (Shechem-Comité);42
+13;P13;P13_02;Germany;Babil;1899;1917;resumed;completed;"Excavation Team: Robert Koldewey & Walter Andrae (Deutsche Orient-Gesellschaft); Bedri; Abdürrezzak; Haydar (Ottoman Imperial Museum)";1
+27;P14;P14_02;Germany;Tell Balata;1913;1914;initial;paused;Excavation Team: Ernest Sellin (Deutsche Orient-Gesellschaft & Vienna Academy of Sciences);41
+14;P15;P15_01;Germany;Pergamon;1878;1886;initial;paused;Excavation Team: Carl Humann & Alexander Conze;4
+14;P15;P15_02;Germany;Pergamon;1903;1913;resumed;paused;"Excavation Team: Wilhelm Dörpfeld & Alexander Conze (Deutsches Archäologisches Institut); Ahmet (Ottoman Imperial Museum)";5
+14;P15;P15_03;Germany;Pergamon;1927;1936;resumed;completed;"Excavation Team: Theodor Wiegand (The Museums of Berlin); 
+Haydar; Osman Feyzi Bayatlı (Ottoman Imperial Museum)";6
+15;P16;P16_01;Germany;Zinjirli;1888;1902;initial;completed;"Excavation Team: Carl Humann & Felix von Luschan & Robert Koldewey (Deutsche Orient-Gesellschaft); Bedri; Mistakidis; Arslan (Ottoman Imperial Museum)";13
+16;P17;P17_01;Germany;Priene;1894;1895;initial;paused;"Excavation Team: Carl Humann & Theodor Wiegand (The Museums of Berlin); Halil; Bedri (Ottoman Imperial Museum)";63
+16;P17;P17_02;Germany;Priene;1895;1899;resumed;completed;"Excavation Team: Theodor Wiegand & Hans Schrader (The Museums of Berlin); Halil; Bedri (Ottoman Imperial Museum)";64
+17;P18;P18_01;Germany;Bozöyük;1895;1896;initial;completed;"Excavation Team: Alfred Körte (Société du Chemin de Fer Ottoman d'Anatolie & Deutsches Archäologisches Institut); Bedri (Ottoman Imperial Museum)";45
+18;P19;P19_01;Germany;Gordion;1900;1900;initial;completed;"Excavation Team: Gustav Körte (Deutsches Archäologisches Institut); Ahmet Feridun (Ottoman Imperial Museum)";3
+19;P20;P20_01;Germany;Shuruppak;1902;1903;initial;completed;"Excavation Team: Friedrich Delitzsch (Deutsche Orient-Gesellschaft); Abdülkadir; Rauf (Ottoman Imperial Museum)";9
+20;P21;P21_01;Germany;Palmyra;1902;1902;initial;completed;"Excavation Team: Otto Puchstein (Deutsches Archäologisches Institut); Theodor Makridi (Ottoman Imperial Museum)";17
+21;P22;P22_01;Germany;Qal'at Sherqat;1903;1914;initial;completed;"Excavation Team: Robert Koldewey & Walter Andrae (Deutsche Orient-Gesellschaft)
+ Abdülkadir; Hakkı (Ottoman Imperial Museum) ";2
+22;P23;P23_01;Germany;Didyma;1906;1913;initial;completed;Excavation Team: Theodor Wiegand (The Museums of Berlin & Deutsches Archäologisches Institut);12
+23;P24;P24_01;Germany;Hattusa;1906;1912;initial;completed;"Excavation Team: Hugo Winckler (Deutsche Orient-Gesellschaft); Theodor Makridi (Ottoman Imperial Museum)";18
+24;P25;P25_01;Germany;Nysa;1907;1909;initial;completed;Excavation Team: Walther von Diest (Deutsches Archäologisches Institut);14
+25;P26;P26_01;Germany;Tell Halaf;1911;1913;initial;paused;"Excavation Team: Baron Max von Oppenheim; Ahmet Dürri (Ottoman Imperial Museum)";15
+25;P26;P26_02;Germany;Tell Halaf;1927;1929;resumed;completed;Excavation Team: Baron Max von Oppenheim;16
+28;P27;P27_01;Germany;Troy;1870;1890;initial;paused;"Excavation Team: Heinrich Schliemann & Wilhelm Dörpfeld (1882; 1888–1890); Bedri (Ottoman Imperial Museum)";7
+28;P27;P27_02;Germany;Troy;1893;1894;resumed;paused;Excavation Team: Wilhelm Dörpfeld (Kaiser Wilhelm II);8
+26;P28;P28_01;Germany;Çorum Sungurlu;1917;1917;initial;completed;"Excavation Team: 6th Army Commander Halil Kut (Ottoman Government); Friedrich Bronsart von Schellendorf (German Government)";46
+29;P29;P29_01;France;Aphrodisias;1904;1905;initial;completed;"Excavation Team: Paul Gaudin & Gustave Mendel (Société Ottomane du Chemin de fer de Smyrne–Cassaba et Prolongements); Ahmet Aziz (Ottoman Imperial Museum)";21
+28;P27;P27_03;France;Troy;1922;1924;resumed;completed;Excavation Team: The French Army;25
+30;P30;P30_01;France;Tello;1877;1901;initial;paused;"Excavation Team: Ernest Chaquin de Sarzec (The Louvre Museum); Yusuf Hüsnü (Ottoman Imperial Museum)";19
+30;P30;P30_02;France;Tello;1903;1909;resumed;completed;"Excavation Team: Gaston Cros (The Louvre Museum); Emin (Ottoman Imperial Museum)";20
+31;P31;P31_01;France;Phocaea;1913;1914;initial;completed;Excavation Team: Félix Sartiaux (The French Government);22
+32;P32;P32_01;France;Makrikoy;1922;1924;initial;completed;"Excavation Team: The French Army; Theodor Makridi (Ottoman Imperial Museum)";23
+33;P33;P33_01;France;Seraglio Point;1922;1923;initial;completed;Excavation Team: The French Army;24
+34;P34;P34_01;Russia;Monastery of Stoudios;1907;1909;initial;completed;Excavation Team: Fyodor Ivanovich Uspensky & B. Pancenko (Russian Archaeological Institute);39
+35;P35;P35_01;Denmark;Lindos;1902;1914;initial;completed;Excavation Team: Karl Frederik Kinch & Christian Blinkenberg (Carlsberg Institute of Denmark);40
+36;P36;P36_01;Austria;Tell Ta'yinat;1902;1904;initial;completed;Excavation Team: Ernest Sellin (Vienna Academy of Sciences & The Austrian Ministry of Education);43
+37;P37;P37_01;Italia;Crete;1884;1914;initial;completed;"Excavation Team: Federico Halbherr (Missione Archeologica Italiana di Creta & Archaeological Institute of America; Scuola Archeologica Italiana di Atene)";58
+38;P38;P38_01;Italia;Bodrum Castle;1919;1921;initial;completed;Excavation Team: Amedeo Maiuri (Regia Scuola Archeologica Italiana di Atene);44
+39;P39;P39_01;Italia;Antalya Castle;1919;1921;initial;completed;Excavation Team: Giuseppe Moretti & Biagio Pace (Regia Scuola Archeologica Italiana di Atene);62
+40;P40;P40_01;United States;Niffer;1889;1890;initial;paused;"Excavation Team: John Punnett Peters (University of Pensylvania -Babylonian Exploration Fund); Mehmet Salih (Ottoman Imperial Museum)";54
+40;P40;P40_02;United States;Niffer;1893;1896;resumed;paused;"Excavation Team: John Henry Haynes (University of Pensylvania -Babylonian Exploration Fund); Davud Niyazi (Ottoman Imperial Museum)";55
+40;P40;P40_03;United States;Niffer;1899;1900;resumed;completed;"Excavation Team: Hermann Volrath Hilprecht (University of Pensylvania -Babylonian Exploration Fund); Abdurrahman Şevki; Abdülkadir (Ottoman Imperial Museum)";56
+41;P41;P41_01;United States;Bismya;1903;1904;initial;completed;"Excavation Team: Edgar James Banks & Robert Francis Harper (University of Chicago -Oriental Exploration Fund); Haydar; Bedri (Ottoman Imperial Museum)";57
+42;P42;P42_01;United States;Sebastia;1909;1910;initial;completed;"Excavation Team: George Andrew Reisner (Harvard University); Sait Nabluslu; Şevket Efendi (Ottoman Imperial Museum)";59
+43;P43;P43_01;United States;Sardes;1910;1914;initial;paused;"Excavation Team: Howard Crosby Butler (American Society for the Excavation of Sardis); Vangel; Aziz Ogan (Ottoman Imperial Museum)";60
+43;P43;P43_02;United States;Sardes;1922;1922;resumed;completed;Excavation Team: Howard Crosby Butler (American Society for the Excavation of Sardis);61
+44;P44;P44_01;Germany & Sweden;Larissa;1902;1902;initial;paused;"Excavation Team: Johannes Boehlau (Kassel Museum) & Lennart Kjellberg (Uppsala University); Vangel; Mimaroğlu (Ottoman Imperial Museum)  ";10
+44;P44;P44_02;Germany & Sweden;Larissa;1932;1934;resumed;completed;"Excavation Team: Johannes Boehlau & Karl Schefold (Deutsches Archäologisches Institut) & Lennart Kjellberg (Uppsala University); Mustafa; Necdet (Ottoman Imperial Museum)";11
+45;P45;P45_01;Britain & Germany;Tell-el-Mütesellim;1903;1905;initial;completed;"Excavation Team: Gottlieb Schumacher (The Palestine Exploration Fund & Deutscher Palästina-Verein); Salim Rızkullah; İskender (Ottoman Imperial Museum)";38

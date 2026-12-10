@@ -1,0 +1,260 @@
+/* =============================================================================
+   DESIGN TOKENS
+   Colors, type, and spacing owned by this stylesheet.
+   SVG positions, scroll phases, and the cover / grid layouts are in the
+   DESIGN object at the top of script.js.
+   ============================================================================= */
+
+:root {
+    /* Even years use color 1. Odd years use color 2. */
+    --year-color-1: #ffffff;
+    --year-color-2: #f2f2f2;
+
+    --font-family: Helvetica, Arial, sans-serif;
+
+    /* Length of the cover → grid → timeline scroll. Phase splits: DESIGN.scroll. */
+    --intro-scroll-height: 500vh;
+
+    --tooltip-max-width: 280px;
+    --tooltip-font-size: 12px;
+    --tooltip-line-height: 1.5;
+    --tooltip-dates-pad: 6px 12px;
+    --tooltip-dates-gap: 5px;
+    --tooltip-body-pad: 12px;
+
+    --country-label-size: 10px;
+    --country-title-size: 32px;
+    --country-title-gap: 100px;
+    --country-section-pad: 30px;
+    --country-instruction-size: 13px;
+    --country-instruction-gap: 25px;
+
+    --point-empty-fill: #ffffff;
+    --country-tooltip-background: #ffffff;
+}
+
+
+/* =============================================================================
+   COUNTRY COLORS
+   Applied wherever an element or one of its parents has data-country.
+   ============================================================================= */
+
+[data-country="Germany"] {
+    --country-color: #364323;
+}
+
+[data-country="France"] {
+    --country-color: #5e222e;
+}
+
+[data-country="Britain"] {
+    --country-color: #934527;
+}
+
+[data-country="Russia"] {
+    --country-color: #c18330;
+}
+
+[data-country="Denmark"] {
+    --country-color: #3a2e60;
+}
+
+[data-country="Netherlands"] {
+    --country-color: #5b7d82;
+}
+
+[data-country="Austria"] {
+    --country-color: #82654a;
+}
+
+[data-country="Italia"] {
+    --country-color: #58734f;
+}
+
+[data-country="Ottoman"] {
+    --country-color: #a65b73;
+}
+
+[data-country="United States"] {
+    --country-color: #426e91;
+}
+
+[data-country="Germany & Sweden"] {
+    --country-color: #827b36;
+}
+
+[data-country="Britain & Germany"] {
+    --country-color: #756e86;
+}
+
+
+/* =============================================================================
+   PAGE
+   ============================================================================= */
+
+body,
+svg text {
+    font-family: var(--font-family);
+}
+
+
+/* =============================================================================
+   OVERVIEW TIMELINE
+   ============================================================================= */
+
+.project-line,
+.segment-connector {
+    stroke: var(--country-color, #333333);
+}
+
+.project-point {
+    stroke: var(--country-color, #333333);
+}
+
+.project-point[data-filled="true"] {
+    fill: var(--country-color, #333333);
+}
+
+.project-point[data-filled="false"] {
+    fill: var(--point-empty-fill);
+}
+
+.year-bands .year-band-even {
+    fill: var(--year-color-1);
+}
+
+.year-bands .year-band-odd {
+    fill: var(--year-color-2);
+}
+
+.time-axis .domain,
+.time-axis .tick line {
+    display: none;
+}
+
+.country-label,
+.project-label {
+    fill: var(--country-color, #333333);
+}
+
+.country-label {
+    font-size: var(--country-label-size);
+}
+
+
+/* =============================================================================
+   PROJECT TOOLTIP
+   ============================================================================= */
+
+.project-tooltip {
+    position: fixed;
+    display: none;
+    max-width: var(--tooltip-max-width);
+    font-size: var(--tooltip-font-size);
+    line-height: var(--tooltip-line-height);
+    pointer-events: none;
+    z-index: 100;
+    color: var(--tooltip-color);
+}
+
+.tooltip-dates {
+    background-color: color-mix(in srgb, var(--tooltip-color) 8%, white);
+    padding: var(--tooltip-dates-pad);
+    margin-bottom: var(--tooltip-dates-gap);
+    font-weight: bold;
+    text-align: center;
+}
+
+.tooltip-description {
+    background-color: color-mix(in srgb, var(--tooltip-color) 8%, white);
+    padding: var(--tooltip-body-pad);
+    text-align: center;
+}
+
+.country-tooltip .tooltip-dates,
+.country-tooltip .tooltip-description {
+    background-color: var(--country-tooltip-background);
+}
+
+
+/* =============================================================================
+   COVER SCROLL
+   The sticky frame stays one viewport tall. DESIGN.scroll times the motion.
+   ============================================================================= */
+
+#intro-scroll {
+    height: var(--intro-scroll-height);
+    position: relative;
+}
+
+#intro-sticky {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+/* The drawing has a fixed viewBox. The browser only scales that picture. */
+#timeline {
+    width: 100%;
+    height: 100%;
+}
+
+#timeline svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+
+/* =============================================================================
+   COUNTRY SECTIONS
+   ============================================================================= */
+
+.country-section {
+    min-height: 100vh;
+    box-sizing: border-box;
+    padding: var(--country-section-pad) 0;
+    background-color: color-mix(in srgb, var(--country-color) 8%, white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.country-section h2 {
+    text-align: center;
+    color: var(--country-color);
+    font-size: var(--country-title-size);
+    font-weight: normal;
+    margin-top: 0;
+    margin-bottom: var(--country-title-gap);
+    position: relative;
+}
+
+.country-timeline {
+    width: 100%;
+}
+
+.detail-time-grid line {
+    stroke: var(--country-color);
+    stroke-opacity: 0.3;
+}
+
+.detail-time-axis text {
+    fill: var(--country-color);
+}
+
+.country-instruction {
+    text-align: center;
+    font-size: var(--country-instruction-size);
+    color: var(--country-color);
+    margin: var(--country-instruction-gap) 0 0;
+}
+
+.country-section .project-label[data-status="resumed"] {
+    fill: var(--point-empty-fill);
+    stroke: var(--country-color);
+    stroke-width: 1;
+    paint-order: stroke fill;
+    stroke-linejoin: round;
+}

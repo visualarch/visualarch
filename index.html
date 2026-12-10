@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline Visualization</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+</head>
+<body>
+
+    <!-- Shown while the CSV files load, then hidden. -->
+    <h1>Timeline Visualization</h1>
+    <p id="status">Loading data...</p>
+
+    <!-- Cover, interactive grid, and overview timeline. Scroll drives the transition. -->
+    <section id="intro-scroll">
+        <div id="intro-sticky">
+            <div id="timeline"></div>
+        </div>
+    </section>
+
+    <!-- One timeline per country, below the overview. -->
+    <div id="country-timelines"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
