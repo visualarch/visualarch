@@ -42,7 +42,7 @@ const DESIGN = {
         /* Keep the same number of lines as grid.titles. */
         titles: [
             { text: "Visualisation of the", size: 18, color: "#333333", weight: "bold" },
-            { text: "Istanbul Archaeological Museums’ Archives", size: 18, color: "#333333", weight: "bold" },
+            { text: "Istanbul Archaeological Museums Archives", size: 18, color: "#333333", weight: "bold" },
             { text: "Timeline", size: 15, color: "#333333", weight: "normal" }
         ],
         /* Title block sits this far above the vertical center. */
@@ -57,12 +57,7 @@ const DESIGN = {
                 color: "#666666",
                 text: "This timeline presents data retrieved from the Istanbul Archaeological Museums Archives, made accessible to the public by the Presidency of the Republic of Türkiye Directorate of State Archives. Documents are listed in the Depository of Ottoman State Archives, under the catalogue Müze-i Hümayun Evrakı (MÜZ. ARK). The aim is to create an interactive timeline showing archaeological activities carried out by various nations in Ottoman territories during the late 19th and early 20th centuries."
             },
-            {
-                size: 9,
-                lineSpacing: 13,
-                color: "#666666",
-                text: "This scientific research project is supported by Istanbul Technical University. MGA-2025-46574 (Osmanlı Arkeoloji Tarihine Bütünsel Bir Bakış)\nResearch & Indexing: Nilay Özlü Karaca (nilay.ozlu@itu.edu.tr) & Eda Nur Dalgıç (edanurdalgic@gmail.com) / Visualization & Interface Design: Nergis Aşar (nergis.asar@itu.edu.tr) / Transliteration: Nilay Özlü, İsmail Keskin (ismail.keskin@gmail.com) & Anıl Göç (history.anilgoc@gmail.com)"
-            }
+           
         ],
         descriptionCenterOffset: -24,
         paragraphGap: 14,
@@ -104,7 +99,7 @@ const DESIGN = {
         /* Same lines as cover.titles, in the same order. */
         titles: [
             { text: "Visualisation of the", y: 40, size: 22, color: "#333333", weight: "bold" },
-            { text: "Istanbul Archaeological Museums’ Archives", y: 65, size: 22, color: "#333333", weight: "bold" },
+            { text: "Istanbul Archaeological Museums Archives", y: 65, size: 22, color: "#333333", weight: "bold" },
             { text: "Timeline", y: 90, size: 16, color: "#333333", weight: "normal" }
         ],
 
